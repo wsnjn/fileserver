@@ -1,0 +1,12 @@
+server:
+  port: 8088
+
+spring:
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 200MB
+      max-request-size: 200MB
+
+file:
+  upload-dir: /www/uploads
